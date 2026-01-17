@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Service Proposal Cover</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'IBM Plex Mono', monospace;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .slide-container {
+            width: 1920px;
+            height: 1080px;
+            background-color: white;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #eee; /* Subtle border for visibility in preview */
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<!-- Structural Grid Lines - Subtle Hierarchy -->
+<div class="absolute top-[80px] left-0 right-0 h-px bg-gray-200 z-0"></div>
+<div class="absolute bottom-[200px] left-0 right-0 h-px bg-black z-0"></div> <!-- Stronger baseline -->
+<!-- Main Content Area -->
+<div class="flex-1 flex flex-col justify-end px-[120px] pb-[280px] relative z-10">
+<!-- Massive Title -->
+<div class="space-y-4">
+<h1 class="text-[120px] leading-[0.85] font-bold tracking-tighter text-black uppercase">
+                    Service<br/>
+                    Proposal
+                </h1>
+<p class="text-4xl text-gray-600 font-light tracking-tight mt-6">
+                    For Marketing Services
+                </p>
+</div>
+</div>
+<!-- Bottom Metadata Grid -->
+<div class="h-[200px] flex w-full relative z-10 px-[120px]">
+<!-- Client Section -->
+<div class="w-1/2 pt-12 pr-12 border-r border-gray-200">
+<span class="block text-xs uppercase tracking-[0.15em] font-bold text-gray-500 mb-4">01 / Client</span>
+<p class="text-3xl font-bold text-black leading-tight">Mr. Moataz Wahby</p>
+</div>
+<!-- Prepared By Section -->
+<div class="w-1/2 pt-12 pl-12">
+<span class="block text-xs uppercase tracking-[0.15em] font-bold text-gray-500 mb-4">02 / Prepared By</span>
+<p class="text-3xl font-bold text-black leading-tight">Ahmed Abo Obyda Ebn El Garah</p>
+<button 
+  class="mt-4 bg-black text-white px-6 py-2 rounded-full hover:bg-gray-800 transition-colors"
+  onclick="window.location.href='test.html'">
+  Next
+</button>
+
+
+</div>
+</div>
+</div>
+</body>
+</html>
